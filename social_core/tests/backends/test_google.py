@@ -1,6 +1,6 @@
 import datetime
 import json
-import unittest2
+import unittest
 
 from httpretty import HTTPretty
 

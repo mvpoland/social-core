@@ -7,7 +7,7 @@ import time
 import json
 import base64
 import hashlib
-from django.utils.translation import ugettext_lazy as _
+from django.utils.translation import gettext_lazy as _
 
 from ..utils import parse_qs, constant_time_compare, handle_http_errors
 from .oauth import BaseOAuth2

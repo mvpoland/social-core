@@ -1,5 +1,5 @@
 import sys
-import unittest2 as unittest
+import unittest
 
 try:
     from unittest.mock import Mock

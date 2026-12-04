@@ -1,4 +1,4 @@
-import unittest2
+import unittest
 
 from .oauth import OAuth1Test, OAuth2Test
 from .open_id_connect import OpenIdConnectTestMixin
