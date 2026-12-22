@@ -3,7 +3,7 @@ import os
 import sys
 import json
 import datetime
-import unittest2
+import unittest
 import base64
 from calendar import timegm
 
@@ -138,7 +138,7 @@ class OpenIdConnectTestMixin(object):
         if tamper_message:
             header, msg, sig = body['id_token'].split('.')
             id_token['sub'] = '1235'
-            msg = base64.encodestring(json.dumps(id_token).encode()).decode()
+            msg = base64.encodebytes(json.dumps(id_token).encode()).decode()
             body['id_token'] = '.'.join([header, msg, sig])
 
         return json.dumps(body)

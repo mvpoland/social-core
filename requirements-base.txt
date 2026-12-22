@@ -4,3 +4,4 @@ requests-oauthlib>=0.6.1
 six>=1.10.0
 PyJWT>=1.4.0
 cryptography>=1.4
+Django>=3.2,<5.0

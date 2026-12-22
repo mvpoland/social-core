@@ -1,4 +1,4 @@
-import unittest2 as unittest
+import unittest
 try:
     from mock import Mock, patch
 except ImportError:

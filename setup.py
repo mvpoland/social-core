@@ -84,6 +84,7 @@ setup(
     long_description=long_description() or LONG_DESCRIPTION,
     long_description_content_type="text/markdown",
     install_requires=requirements,
+    python_requires='>=3.9',
     extras_require={
         'openidconnect': [requirements_openidconnect],
         'saml': [requirements_saml],
@@ -100,13 +101,15 @@ setup(
         'License :: OSI Approved :: BSD License',
         'Intended Audience :: Developers',
         'Environment :: Web Environment',
+        'Framework :: Django',
+        'Framework :: Django :: 3.2',
+        'Framework :: Django :: 4.2',
         'Programming Language :: Python',
-        'Programming Language :: Python :: 2',
-        'Programming Language :: Python :: 2.7',
         'Programming Language :: Python :: 3',
-        'Programming Language :: Python :: 3.5',
-        'Programming Language :: Python :: 3.6',
-        'Programming Language :: Python :: 3.7',
+        'Programming Language :: Python :: 3 :: Only',
+        'Programming Language :: Python :: 3.9',
+        'Programming Language :: Python :: 3.10',
+        'Programming Language :: Python :: 3.11',
     ],
     package_data={
         'social_core/tests': [

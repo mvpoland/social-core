@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## 3.3.3.3 - 2026-12-04
+
+### Added
+- Support for Django 4.2 and Python 3.10 and 3.11 (tested with `tox`)
+
+### Changed
+- Requires Python 3.9 or newer and declares its dependency on Django (`Django>=3.2,<5.0`)
+- Replaced `ugettext_lazy` with `gettext_lazy` and `base64.decodestring()` with `base64.decodebytes()`
+
 ## [Unreleased](https://github.com/python-social-auth/social-core/commits/master)
 
 ### Changed
